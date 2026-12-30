@@ -1,0 +1,13 @@
+gradio
+torch
+timm
+albumentations
+transformers
+soundfile
+librosa
+numpy
+pandas
+matplotlib
+Pillow
+# Optional: only needed if launching with --ngrok
+pyngrok
